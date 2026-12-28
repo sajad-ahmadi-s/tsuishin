@@ -1,0 +1,381 @@
+{
+  "@@locale": "en",
+  "editPhoto":"Edit",
+  "framePhoto":"Frame",
+  "imageEditFailed":"Could not edit this image. Try a different photo.",
+  "resetImage":"Reset",
+  "chatFolders":"Chat folders",
+  "folderName":"Folder name",
+  "folderInstructions":"Enter a folder name or choose an existing folder, then select the chats to include.",
+  "existingFolders":"Existing folders",
+  "noChatFolder":"No folder",
+  "chatFolderCurrent":"Current folder: {folder}",
+  "@chatFolderCurrent":{"placeholders":{"folder":{"type":"String"}}},
+  "allChats":"All chats",
+  "outbox":"Outbox",
+  "queuedRetry":"Waiting to send. Retrying automatically.",
+  "cancelDelivery":"Cancel delivery",
+  "scheduleText":"Schedule message",
+  "scheduledTexts":"Scheduled messages",
+  "noScheduled":"No scheduled messages",
+  "scheduleHint":"Hold Send to schedule a text message.",
+  "toolFailed":"Couldn’t complete the request. Please try again.",
+  "translateText":"Translate",
+  "transcribeVoice":"Transcribe",
+  "languageConsent":"Send only this message or voice clip to OpenAI for processing?",
+  "targetLanguage":"Translate into",
+  "pushTitle":"Push notifications",
+  "pushOn":"On",
+  "pushOff":"Off",
+  "pushFailed":"Couldn’t update notifications. Check permissions and connectivity.",
+  "archiveChat": "Archive",
+  "restoreChat": "Unarchive",
+  "archivedChats": "Archived chats",
+  "pinChat": "Pin",
+  "muteChat": "Mute",
+  "unmuteChat": "Unmute",
+  "mutedChat": "Muted",
+  "pinnedChat": "Pinned",
+  "markUnread": "Mark unread",
+  "markRead": "Mark read",
+  "draftLabel": "Draft",
+  "unreadDivider": "Unread messages",
+  "chatSaveError": "Couldn’t save or load local chat changes.",
+  "chatReadError": "Couldn’t mark the chat as read.",
+  "savedMessages": "Saved Messages",
+  "personalNotes": "Private notes and forwards",
+  "typingStatus": "Typing…",
+  "editMessage": "Edit message",
+  "editFailed": "Couldn’t update the message. Try again.",
+  "editedLabel": "Edited",
+  "globalSearch": "Search all chats",
+  "allResults": "All",
+  "mediaResults": "Media",
+  "linkResults": "Links",
+  "senderFilter": "Sender",
+  "dateFilter": "Date",
+  "voiceSeek": "Seek voice message",
+  "voiceSpeed": "Playback speed",
+  "appName": "Tsuishin",
+  "setupTitle": "Set up Tsuishin",
+  "setupInstructions": "Copy config/dev.example.json to config/dev.json, enter your Supabase project URL and publishable key, then run flutter run --dart-define-from-file=config/dev.json.",
+  "startupFailed": "Tsuishin could not start. Try again.",
+  "authFailed": "The authentication request failed. Try again.",
+  "pinMessage": "Pin message",
+  "unpin": "Unpin",
+  "unpinMessage": "Unpin message",
+  "pinnedMessages": "Pinned messages",
+  "pinnedMessage": "Pinned message",
+  "pinFailed": "Could not update the pinned message.",
+  "dismissVoiceError": "Dismiss",
+  "voiceMessage": "Voice message",
+  "recordVoice": "Record voice message",
+  "recordingVoice": "Recording",
+  "voicePermissionDenied": "Microphone access is needed to record a voice message.",
+  "voiceRecordingFailed": "Could not record the voice message.",
+  "voicePlaybackFailed": "Could not play the voice message.",
+  "playVoice": "Play voice message",
+  "pauseVoice": "Pause voice message",
+  "retry": "Retry",
+  "email": "Email",
+  "password": "Password",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "signIn": "Sign in",
+  "showKeyboard": "Show keyboard",
+  "register": "Register",
+  "loginMode": "Login",
+  "createAccount": "Create account",
+  "confirmEmail": "Check your email to confirm your account, then sign in.",
+  "registerFailed": "Could not create an account. Check your details and try again.",
+  "invalidRegistration": "Enter a name of up to 80 characters, a valid email address and a password of at least 8 characters.",
+  "signOut": "Sign out",
+  "signedIn": "You're signed in.",
+  "inboxTitle": "Messages",
+  "newMessage": "New message",
+  "emptyInbox": "No conversations yet.",
+  "emptyThread": "Start the conversation.",
+  "emptyContacts": "No contacts found.",
+  "findContact": "Find a contact",
+  "directUnavailable": "Messages could not be loaded.",
+  "contactUnavailable": "The contact request failed.",
+  "previewQuestion": "Tea after work?",
+  "previewAnswer": "See you at six!",
+  "demoConfirmation": "Demo signup complete. No email was sent. Sign in with the demo credentials.",
+  "messageField": "Message",
+  "sendMessage": "Send",
+  "sendFailed": "Message could not be sent.",
+  "invalidDraft": "Enter a message of up to 4,000 characters.",
+  "sendingMessage": "Sending",
+  "failedMessage": "Failed",
+  "sentMessage": "Sent",
+  "jumpToLatest": "Jump to latest",
+  "unreadMessages": "{count, plural, one{1 unread message} other{{count} unread messages}}",
+  "@unreadMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settings": "Settings",
+  "contacts": "Contacts",
+  "chats": "Chats",
+  "myProfile": "My Profile",
+  "theme": "Theme",
+  "systemTheme": "System",
+  "cachedReading": "Showing saved messages. They may be out of date.",
+  "cacheUnavailable": "Offline storage is unavailable. Live messages are still available.",
+  "loginTagline": "A little more to say.",
+  "readMessage": "Read",
+  "profile": "Profile",
+  "displayName": "Display name",
+  "saveProfile": "Save",
+  "profileFailed": "Your profile could not be updated. Please try again.",
+  "invalidDisplayName": "Enter a name between 1 and 80 characters.",
+  "addPhoto": "Add photo",
+  "changePhoto": "Change photo",
+  "removePhoto": "Remove photo",
+  "invalidPhoto": "Choose a JPEG, PNG or WebP image smaller than 5 MB.",
+  "photoFailed": "The photo could not be updated. Please try again.",
+  "photoCleanupFailed": "An unused photo could not be deleted. Retry to finish cleanup.",
+  "reply": "Reply",
+  "cancelReply": "Cancel reply",
+  "you": "You",
+  "replyUnavailable": "The original message is unavailable.",
+  "react": "React",
+  "quickReaction": "React with a heart",
+  "reactWith": "React with {emoji}",
+  "reactionCount": "{emoji}, {count} reactions",
+  "reactionFailed": "The reaction could not be updated.",
+  "@reactWith": {
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      }
+    }
+  },
+  "@reactionCount": {
+    "placeholders": {
+      "emoji": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteMessage": "Delete message",
+  "deleteMessageConfirmation": "Delete this message for everyone? This cannot be undone.",
+  "messageDeleted": "Message deleted",
+  "messageDeletionFailed": "Could not delete message.",
+  "searchMessages": "Search messages",
+  "messageSearchScope": "Text messages in your conversation with {name}.",
+  "@messageSearchScope": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "messageSearchCached": "Showing cached history only. Full history is unavailable. Search again when connected.",
+  "messageSearchEmpty": "No matching messages",
+  "messageSearchFailed": "Could not search messages.",
+  "messageSearchTooLong": "Use a search of 128 characters or fewer.",
+  "moreSearchResults": "Older search results",
+  "appearanceSaveFailed": "Your appearance preference could not be saved or restored. Try again.",
+  "accentColor": "Accent color",
+  "themeAccent": "Theme default",
+  "accentBlue": "Blue",
+  "accentTeal": "Teal",
+  "accentGreen": "Green",
+  "accentAmber": "Amber",
+  "accentCoral": "Coral",
+  "accentRose": "Rose",
+  "accentViolet": "Violet",
+  "searchEmojis": "Search emoji",
+  "moreEmojis": "More emoji",
+  "copyMessage": "Copy Text",
+  "forwardMessage": "Forward",
+  "selectMessage": "Select",
+  "deleteMessageAction": "Delete",
+  "forwardFailed": "Some messages could not be forwarded.",
+  "messagesForwarded": "Messages forwarded.",
+  "copyFailed": "Could not copy messages.",
+  "selectedMessages": "{count} selected",
+  "@selectedMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "forwardedFrom": "Forwarded from {name}",
+  "@forwardedFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteSelectedMessagesConfirmation": "Delete the selected messages for everyone? This cannot be undone.",
+  "presenceUnavailable": "Status unavailable",
+  "presencePrivacy": "Online status and last seen",
+  "presenceHidden": "Nobody",
+  "presenceContacts": "People I message",
+  "presencePrivacyDescription": "People in your conversations can see when you are online and when you were last active.",
+  "presenceSettingsFailed": "Could not confirm your presence setting. Check your connection and retry.",
+  "presenceOnline": "Online",
+  "presenceHiddenStatus": "Last seen hidden",
+  "presenceLastSeenNow": "Last seen just now",
+  "presenceLastSeenMinutes": "{count, plural, one{Last seen 1 minute ago} other{Last seen {count} minutes ago}}",
+  "@presenceLastSeenMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "presenceLastSeenHours": "{count, plural, one{Last seen 1 hour ago} other{Last seen {count} hours ago}}",
+  "@presenceLastSeenHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "presenceLastSeenDays": "{count, plural, one{Last seen 1 day ago} other{Last seen {count} days ago}}",
+  "@presenceLastSeenDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "presenceLastSeenWeeks": "{count, plural, one{Last seen 1 week ago} other{Last seen {count} weeks ago}}",
+  "@presenceLastSeenWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "presenceLastSeenMonths": "{count, plural, one{Last seen 1 month ago} other{Last seen {count} months ago}}",
+  "@presenceLastSeenMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "presenceLastSeenYears": "{count, plural, one{Last seen 1 year ago} other{Last seen {count} years ago}}",
+  "@presenceLastSeenYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "messageDateToday": "Today",
+  "messageDateYesterday": "Yesterday",
+  "attachmentCaption": "Add a caption",
+  "selectFromGallery": "Select from Gallery",
+  "selectFromFiles": "Browse files",
+  "recentlySentFiles": "Recent files",
+  "attachTitle": "Attach",
+  "recentContacts": "Recent contacts",
+  "continuePhotos": "Continue ({count})",
+  "@continuePhotos": {"placeholders": {"count": {"type": "int"}}},
+  "emojiRecent": "Recent",
+  "emojiFaces": "Smileys and people",
+  "emojiAnimals": "Animals and nature",
+  "emojiFood": "Food and drinks",
+  "emojiActivities": "Activities",
+  "emojiTravel": "Travel",
+  "emojiObjects": "Objects",
+  "emojiSymbols": "Symbols and flags",
+  "emojiDelete": "Delete previous character",
+  "attachRecents": "Recents",
+  "attachClose": "Close sheet",
+  "attachGalleryUnavailable": "Recent photos are unavailable. You can still choose a photo.",
+  "attachmentSelectionLimit": "You can select up to 10 photos.",
+  "sendPhotos": "Send {count}",
+  "@sendPhotos": {"placeholders": {"count": {"type": "int"}}},
+  "attachPhoto": "Photo",
+  "attachGallery": "Gallery",
+  "attachVideo": "Video",
+  "attachCamera": "Camera",
+  "attachFile": "File",
+  "attachmentTooLarge": "Choose a file up to 20 MB.",
+  "attachmentEmpty": "This file is empty.",
+  "attachmentInvalidName": "This filename is not supported.",
+  "attachmentPickerFailed": "Could not open the picker.",
+  "attachmentUploadFailed": "Could not send the attachment.",
+  "attachmentCleanupFailed": "Could not cancel the upload. Try again.",
+  "attachmentRemovalFailed": "Could not remove an attachment. Try again.",
+  "attachmentPreview": "Attachment preview",
+  "attachmentCancel": "Cancel upload",
+  "attachmentDownload": "Download attachment",
+  "attachmentDownloadFailed": "Could not download the attachment.",
+  "attachmentSave": "Save attachment",
+  "attachmentSaveFailed": "Could not save the attachment.",
+  "attachmentCancelDownload": "Cancel download",
+  "groupPhotoLabel": "Group photo",
+  "sharedPhotoHeading": "Shared photos",
+  "seeAll": "See all",
+  "sharedAttachments": "Shared attachments",
+  "sharedPhotos": "Photos",
+  "sharedFiles": "Files",
+  "sharedMusic": "Music",
+  "sharedEmpty": "Nothing shared here yet.",
+  "sharedFailed": "Could not load shared attachments.",
+  "sharedLoadMore": "Load more",
+  "profileEmail": "Email",
+  "profileBirthday": "Birthday",
+  "profileBio": "Bio",
+  "profileDetails": "Personal details",
+  "profileShareEmail": "Share email with signed-in users",
+  "profileShareBirthday": "Share birthday with signed-in users",
+  "profileShareBio": "Share bio with signed-in users",
+  "profileSaveDetails": "Save details",
+  "profileDetailsSaved": "Details saved.",
+  "profileDetailsFailed": "Could not load or save profile details.",
+  "profileDetailsInvalid": "Enter a valid birthday and a bio of up to 160 characters.",
+  "profileChooseBirthday": "Choose birthday",
+  "profileClearBirthday": "Remove birthday",
+  "newGroup": "New group",
+  "groupDetails": "Group details",
+  "groupName": "Group name",
+  "groupMemberCount": "{count, plural, =1{1 member} other{{count} members}}",
+  "@groupMemberCount": {"placeholders":{"count":{"type":"int"}}},
+  "groupMembers": "Members",
+  "groupOwner": "Owner",
+  "groupAdmin": "Admin",
+  "groupRemoveMember": "Remove member",
+  "groupPromote": "Make admin",
+  "groupDemote": "Remove admin role",
+  "groupTransfer": "Transfer ownership",
+  "groupLeave": "Leave group",
+  "groupOwnerLeave": "Transfer ownership before leaving the group.",
+  "groupAddMembers": "Add members",
+  "groupEdit": "Edit group",
+  "groupSave": "Save group",
+  "groupFailed": "Could not update the group.",
+  "groupAccessDenied": "You no longer have access to this group.",
+  "groupEditDenied": "You no longer have permission to edit this group.",
+  "groupEditInvalid": "Enter a group name of 1–80 characters and use a valid photo up to 5 MB.",
+  "groupInvalid": "Enter a group name and select at least one member. Photos must be valid and under 5 MB.",
+  "groupAddPhoto": "Add group photo",
+  "groupUploadFailed": "Group created. Save again to retry the photo upload, or remove the photo to continue.",
+  "groupPhoto": "Change group photo",
+  "groupRemovePhoto": "Remove group photo",
+  "groupConversation": "Group conversation",
+  "groupSearch": "Search conversations",
+  "searchContacts": "Search contacts",
+  "searchMatchCount": "{count, plural, =1{1 message found} other{{count} messages found}}",
+  "@searchMatchCount": {"placeholders":{"count":{"type":"int"}}},
+  "searchChats": "Search",
+  "sortContacts": "Sort contacts",
+  "sortByName": "Name",
+  "sortByRecent": "Recent chats"
+}

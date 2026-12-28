@@ -1,0 +1,59 @@
+name: tsuishin
+description: An original direct messenger.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.14.2
+  flutter: '>=3.50.2'
+dependencies:
+  emojis: 3.3.0
+  material_ui: ^1.13.0
+  cupertino_ui: ^1.1.8
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  shared_preferences: ^2.5.6
+  dart_mappable: ^4.8.0
+  supabase_flutter: ^2.12.0
+  ui_kit:
+    path: ../ui_kit
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  image_picker: ^1.2.4
+  scroll_to_index: ^3.0.1
+  file_picker: 11.0.2
+  mime: 2.1.0
+  http: 1.7.0
+  photo_manager: 3.12.0
+  camera: 0.12.2
+  record: ^7.2.0
+  just_audio: ^0.10.6
+  path_provider: ^2.1.7
+  video_player: ^2.14.1
+  just_waveform: ^0.0.7
+  firebase_core: ^4.13.0
+  firebase_messaging: ^16.5.0
+  pro_image_editor: ^14.38.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.7.1
+  dart_mappable_builder: ^4.6.0
+  drift_dev: ^2.36.0
+flutter:
+  fonts:
+    - family: CrackingFaceFallback
+      fonts:
+        - asset: assets/fonts/CrackingFaceFallback.ttf
+  assets:
+    - assets/branding/tsuishin-calligraphy.png
+    - assets/branding/tsuishin-wordmark.png
+    - assets/branding/fibers.png
+    - assets/branding/landscape.png
+  generate: true
+  uses-material-design: true
